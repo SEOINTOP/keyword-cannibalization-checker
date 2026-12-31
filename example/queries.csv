@@ -1,0 +1,33 @@
+query,page,clicks,impressions
+manual coffee grinder,https://example.com/grinders/manual/,31,2400
+manual coffee grinder,https://example.com/hand-coffee-grinders/,9,1900
+hand coffee grinder,https://example.com/grinders/manual/,12,1500
+hand coffee grinder,https://example.com/hand-coffee-grinders/,14,1700
+buy manual coffee grinder,https://example.com/grinders/manual/,18,620
+buy manual coffee grinder,https://example.com/hand-coffee-grinders/,7,540
+hand grinder for coffee beans,https://example.com/grinders/manual/,4,310
+hand grinder for coffee beans,https://example.com/hand-coffee-grinders/,3,280
+best manual coffee grinder,https://example.com/grinders/manual/,3,900
+best manual coffee grinder,https://example.com/blog/how-to-choose-a-manual-coffee-grinder/,22,1600
+which manual coffee grinder to buy,https://example.com/grinders/manual/,2,240
+which manual coffee grinder to buy,https://example.com/blog/how-to-choose-a-manual-coffee-grinder/,11,410
+manual grinder steel or ceramic burrs,https://example.com/grinders/manual/,0,120
+manual grinder steel or ceramic burrs,https://example.com/blog/how-to-choose-a-manual-coffee-grinder/,15,380
+espresso machine cleaning,https://example.com/espresso-machines/,0,260
+espresso machine cleaning,https://example.com/blog/descale-espresso-machine/,17,720
+espresso machine maintenance,https://example.com/espresso-machines/,1,190
+espresso machine maintenance,https://example.com/blog/descale-espresso-machine/,9,430
+espresso machine slow flow,https://example.com/espresso-machines/,0,90
+espresso machine slow flow,https://example.com/blog/descale-espresso-machine/,12,310
+coffee gift,https://example.com/gift-cards/,1,210
+coffee gift,https://example.com/gifts/,14,650
+coffee gift card,https://example.com/gift-cards/,19,480
+coffee gift card,https://example.com/gifts/,2,170
+gift for coffee lover,https://example.com/gift-cards/,0,160
+gift for coffee lover,https://example.com/gifts/,16,590
+electric coffee grinder,https://example.com/grinders/electric/,25,2100
+electric coffee grinder,https://example.com/grinders/electric-old/,6,900
+burr grinder electric,https://example.com/grinders/electric/,8,700
+burr grinder electric,https://example.com/grinders/electric-old/,1,260
+buy electric grinder,https://example.com/grinders/electric/,11,420
+buy electric grinder,https://example.com/grinders/electric-old/,2,150
